@@ -1,0 +1,8 @@
+train:
+batch_size: 16
+epochs: 400
+lr: 2e-4
+model:
+n_mel_channels: 80
+upsample_scales: [8,8,2]
+sampling_rate: 22050

@@ -1,0 +1,13 @@
+torch>=2.0.0
+torchaudio
+numpy
+pandas
+librosa
+phonemizer
+matplotlib
+pyyaml
+tqdm
+streamlit
+gradio
+soundfile
+scipy

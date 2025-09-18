@@ -1,0 +1,10 @@
+train:
+batch_size: 32
+epochs: 100
+lr: 1e-3
+device: cuda
+model:
+n_mel_channels: 80
+sampling_rate: 22050
+max_wav_value: 32768.0
+token_embedding_dim: 512
